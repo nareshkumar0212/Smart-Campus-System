@@ -1,0 +1,6 @@
+opencv-contrib-python
+pandas
+matplotlib
+pillow
+qrcode
+pyttsx3
